@@ -6,7 +6,7 @@ bawah setir. Mobilmu sudah bicara lewat jalur CAN — dua kabel, 500 kilobit
 per detik — alat ini yang mendengarkannya.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/YymGfQRr8Dg
 
 ## Yang ditampilkan di OLED
 
